@@ -1,0 +1,47 @@
+[
+    {
+        "population_size": 20,
+        "interval": [-1, 2],
+        "coeficients": [-1, 1, 2],
+        "precision": 6,
+        "probability_crossover": 0.25,
+        "probability_mutation": 0.01,
+        "steps": 50
+    },
+    {
+        "population_size": 50,
+        "interval": [0, 5],
+        "coeficients": [-2, 8, -3],
+        "precision": 5,
+        "probability_crossover": 0.60,
+        "probability_mutation": 0.02,
+        "steps": 100
+    },
+    {
+        "population_size": 30,
+        "interval": [-10, 10],
+        "coeficients": [-0.5, 3, 10],
+        "precision": 7,
+        "probability_crossover": 0.30,
+        "probability_mutation": 0.05,
+        "steps": 80
+    },
+    {
+        "population_size": 20,
+        "interval": [-5, 5],
+        "coeficients": [-1, 0, 0],
+        "precision": 6,
+        "probability_crossover": 0.85,
+        "probability_mutation": 0.01,
+        "steps": 40
+    },
+    {
+        "population_size": 10,
+        "interval": [2, 3],
+        "coeficients": [-10, 50, 0],
+        "precision": 6,
+        "probability_crossover": 0.25,
+        "probability_mutation": 0.10,
+        "steps": 30
+    }
+]
