@@ -26,13 +26,14 @@ The algorithm is fully configurable and receives the following parameters:
 Upon execution, the program generates a detailed text file (e.g., `Evolution.txt`) that transparently documents the mathematical calculations and the algorithm's decisions. 
 
 ### Detailed Structure for Stage 1:
-* **Initial Population:** The bit representation ($B_i$), the corresponding decoded value ($X_i$), and the fitness function value ($f(X_i)$) for each individual.
-* **Selection Probabilities:** The calculation of the individual probability ($p_i = \frac{f(X_i)}{\sum_j f(X_j)}$) and the cumulative probabilities ($q_i$) for the roulette wheel.
-* **Selection Process:** Displaying the random number $u$ generated uniformly over the [0, 1) interval and highlighting the selected chromosome.
+* **Initial Population:** The bit representation (`B_i`), the corresponding decoded value (`X_i`), and the fitness function value (`f(X_i)`) for each individual.
+* **Selection Probabilities:** The calculation of the individual probability (`p_i`) and the cumulative probabilities (`q_i`) for the roulette wheel:
+  `p_i = f(X_i) / Σ f(X_j)`
+* **Selection Process:** Displaying the random number `u` generated uniformly over the [0, 1) interval and highlighting the selected chromosome.
 * **Crossover:** Highlighting the participating chromosomes, the formed pairs, the crossover point, and the resulting generation.
 * **Mutation:** The resulting population after applying random bit mutations.
 
 ### Structure for Stages 2 - N:
 To keep the log readable, the remaining stages report only a summary of the performance evolution:
-* The maximum fitness value within the population ($Max Fitness = \max_i f(X_i)$).
-* The mean fitness value of the population ($Mean Fitness = \frac{1}{n} \sum_i f(X_i)$).
+* The maximum fitness value within the population (`Max Fitness = max f(X_i)`).
+* The mean fitness value of the population (`Mean Fitness = (1/n) * Σ f(X_i)`).
